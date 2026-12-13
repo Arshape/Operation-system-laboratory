@@ -1,0 +1,6 @@
+clang -O2 -Wall -Wextra pow2.c -o pow2
+./pow2 
+
+  
+clang -O2 -Wall -Wextra mk.c -o mk  
+./mk 
